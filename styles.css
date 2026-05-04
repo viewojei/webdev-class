@@ -1,0 +1,139 @@
+h1{
+    font-size: 40px;
+    text-align:center;
+    text-decoration: line-through;
+ text-transform: uppercase;
+ text-shadow: -12px 32px 0px rgba(0,0,0,0.6);
+}
+#title {
+    color: rgb(60, 0, 255);
+}
+#title2 {
+    color: blueviolet;
+}
+#title3 {
+    color: pink;
+}
+h2{
+    text-decoration: dotted;
+    text-transform: uppercase;
+}
+.access1 {
+color:  red;
+}
+.access2 {
+    color:green;
+}
+h3{
+    text-decoration: wavy;
+    text-transform: capitalize;
+}
+h3 {
+    color: yellow;
+}
+h4{
+    text-decoration: line-through;
+    text-transform: uppercase;
+}
+h4 {
+    color: pink;
+}
+h5{
+    text-decoration: solid;
+    text-transform: uppercase;
+}
+h5 {
+    color: green;
+}
+h6{
+    text-decoration: line-through;
+    text-transform: capitalize;
+}
+h6 {
+    color:gray;
+}
+p{
+    text-decoration: line-through;
+text-transform: capitalize;
+}
+
+ol li{
+    text-decoration: dotted;
+    text-transform: uppercase;
+}
+ol li {
+    color: aqua;
+}
+
+div {
+    width: 50rem;
+    height: 50rem;
+    background-color: red;
+    margin-left: 14rem;
+    border-radius: 30px;
+    box-shadow: -6px -4px 0px 0px rgba(0,0,0,0.75);
+-webkit-box-shadow: -6px -4px 0px 0px rgba(0,0,0,0.75);
+-moz-box-shadow: -6px -4px 0px 0px rgba(0,0,0,0.75);
+}
+#container{
+background-image: url("river.jpg");
+height: 100vh;
+width: 100vw;
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+#gradient-container{
+    width: 100vw;
+    height: 100vh;
+background: #2A7B9B;
+background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+}
+
+#box{
+    width: 20rem;
+    height: 20rem;
+    background: yellow;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 2;
+    transition: all 0.7s ease-in-out;
+}
+
+#box:hover{
+    background-color: red;
+}
+
+
+#img-container{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+}
+
+#background-image{
+    width: 100%;
+    height: 100%;
+}
+#overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    inset: 0;
+    height: 100%;
+    width: 100%;
+    z-index: 10;
+    background-color: rgba(0,0,0,0.75);
+}
+#content{
+    color: white;
+    position: absolute;
+    z-index: 20;
+}
+
+
+

@@ -1,0 +1,161 @@
+body {
+    display: grid;
+    grid-template-areas:
+        "header header header"
+        "nav main aside"
+        "footer footer footer";
+    grid-template-columns: 200px 1fr 200px;
+    gap: 16px;
+    padding: 10px;
+}
+
+/* Assign areas */
+header {
+    grid-area: header;
+    background: lightblue;
+}
+
+nav {
+    grid-area: nav;
+    background: lightgreen;
+}
+
+main {
+    grid-area: main;
+    background: lightyellow;
+}
+
+aside {
+    grid-area: aside;
+    background: lightcoral;
+}
+
+footer {
+    grid-area: footer;
+    background: lightgray;
+}
+
+
+body {
+    font-size: 14px;
+}
+
+/* Mobile (default) */
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.sidebar {
+    display: none;
+}
+
+.box {
+    background: lightblue;
+    padding: 20px;
+}
+
+/* Tablet */
+@media (min-width: 600px) {
+    body {
+        font-size: 16px;
+    }
+
+    .container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    body {
+        font-size: 18px;
+    }
+
+    .container {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .sidebar {
+        display: block;
+        background: lightcoral;
+    }
+}
+
+/* Bonus: Print */
+@media print {
+    .sidebar {
+        display: none;
+    }
+
+    body {
+        font-family: serif;
+    }
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    padding: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.image {
+    height: 30px;
+    background: gray;
+    margin-bottom: 3px;
+}
+
+.tag {
+    font-size: 12px;
+    color: blue;
+}
+
+button {
+    margin-top: auto;
+    padding: 10px;
+    background: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@keyframes bounceCard{
+    0%{
+        transform: translateY(0);
+    }
+    
+    50%{
+    
+        transform: translateY(-10PX);
+    }
+    100%{
+        transform: translateY(0);
+    }
+
+}
+ .card{
+    animation: bounceCard 2s ease-in-out infinite;
+ }

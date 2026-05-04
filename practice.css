@@ -1,0 +1,95 @@
+Css
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY BACKGROUND */
+body {
+    min-height: 100vh;
+
+    /* Cross image + watermark text effect */
+    background: 
+        linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)),
+        url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y3Jvc3NlZCUyMGxpbmV8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=800&q=60');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+}
+
+/* WATERMARK TEXT */
+body::before {
+    content: "GOD GOD GOD GOD GOD GOD GOD GOD GOD";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    font-size: 60px;
+    color: rgba(0, 0, 0, 0.05);
+    text-align: center;
+    line-height: 120px;
+    word-spacing: 40px;
+
+    pointer-events: none;
+}
+
+/* MAIN TITLE */
+h1 {
+    text-align: center;
+    margin: 30px 0;
+    font-size: 40px;
+    color: #333;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+/* SECTION TITLES */
+h2 {
+    text-align: center;
+    margin: 20px 0;
+    color: #444;
+}
+
+/* FEATURES CONTAINER (HORIZONTAL LINE) */
+.features {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap; /* makes it responsive */
+    margin: 20px;
+}
+
+/* EACH FEATURE BOX */
+.feature-box {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 20px 30px;
+    border-radius: 15px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.feature-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* CONTACT SECTION */
+.contact {
+    text-align: center;
+    margin: 40px 0;
+    font-size: 18px;
+    color: #222;
+}
+

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global News Hub</title>
+    <link rel="stylesheet" href="newswebsite.css">
+</head>
+<body>
+
+<header>
+    <h1>OjeiLion  News Hub</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#politics">Politics</a></li>
+        <li><a href="#sports">Sports</a></li>
+        <li><a href="#entertainment">Entertainment</a></li>
+    </ul>
+</nav>
+
+<main>
+
+    <!-- POLITICS -->
+    <section id="politics">
+        <h2>Politics</h2>
+
+        <article>
+            <h3>Election Updates</h3>
+            <p>Latest developments in national elections...</p>
+            <button onclick="readMore('politics1')">Read More</button>
+
+<p id="politics1" class="hidden">
+    Diplomatic tensions remain high as global leaders continue negotiations 
+    affecting international trade and oil supply.
+
+    <br><br>
+
+    <a href="https://www.reuters.com/world/" target="_blank">
+        Read full story
+    </a>
+</p>
+            
+        </article> 
+    </section>
+
+    <!-- SPORTS -->
+    <section id="sports">
+        <h2>Sports</h2>
+
+        <article>
+            <h3>Football Highlights</h3>
+            <p>Top matches and player performances...</p>
+            <details>
+    <summary>Read More</summary>
+
+    <p>
+        A major football story is currently trending, with key developments 
+        affecting teams and player performances across Europe.
+
+        <br><br>
+
+        <a href="https://www.bbc.com/sport/football/articles/cqxpjrlry4xo" target="_blank">
+            Read full story on BBC Sport
+        </a>
+    </p>
+</details> 
+        </article>
+    </section>
+
+    <!-- ENTERTAINMENT -->
+    <section id="entertainment">
+        <h2>Entertainment</h2>
+
+        <article>
+            <h3>Celebrity News</h3>
+            <p>Latest updates from the entertainment world...</p>
+            <button onclick="readMore('ent1')">Read More</button>
+            <p id="ent1" class="hidden">
+                Full entertainment gist goes here.
+            </p>
+        </article>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Global News Hub</p>
+</footer>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
